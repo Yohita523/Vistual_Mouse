@@ -1,0 +1,9 @@
+opencv-python
+mediapipe
+pyautogui
+numpy
+Pillow
+keyboard
+pynput
+pywin32
+psutil
